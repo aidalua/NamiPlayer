@@ -1166,6 +1166,36 @@ html.no-unknown-underline #line .c.s-unk * { text-decoration-line:none!important
 @media(min-width:720px){#wBack{align-items:center;padding:18px;}.word-sheet{max-height:min(90dvh,920px);}}
 @media(max-width:520px){.word-sheet{max-height:calc(96dvh - env(safe-area-inset-top));padding-bottom:calc(10px + env(safe-area-inset-bottom));}.word-sheet-scroll{padding-bottom:12px;}}
 </style>
+
+<style id="namiplayer-iphone-fullscreen-fix">
+/* На мобильных устройствах приложение занимает всю видимую область экрана.
+   Верхний safe-area оставляет место для выреза/статус-бара iPhone. */
+html, body {
+  width: 100%;
+  height: 100%;
+  min-height: 100%;
+  margin: 0;
+  overflow: hidden;
+}
+#app {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+  height: 100vh;
+  height: var(--namiplayer-viewport-height, 100dvh);
+  max-height: var(--namiplayer-viewport-height, 100dvh);
+  min-height: 0;
+  box-sizing: border-box;
+  padding-top: env(safe-area-inset-top);
+  padding-right: env(safe-area-inset-right);
+  padding-bottom: 0;
+  padding-left: env(safe-area-inset-left);
+  overflow: hidden;
+}
+</style>
+
 </head>
 <body>
 <div class="home-mode" id="app">
@@ -14177,5 +14207,27 @@ return { timeToMs, stripTags, снятьФуригану, раскрытьСущ
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", bind); else bind();
 })();
 </script>
+
+<script id="namiplayer-iphone-viewport-height">
+(function () {
+  var root = document.documentElement;
+  function updateViewportHeight() {
+    var viewport = window.visualViewport;
+    var height = viewport && viewport.height ? viewport.height : window.innerHeight;
+    if (height > 0) {
+      root.style.setProperty('--namiplayer-viewport-height', height + 'px');
+    }
+  }
+  updateViewportHeight();
+  window.addEventListener('resize', updateViewportHeight, { passive: true });
+  window.addEventListener('orientationchange', function () {
+    window.setTimeout(updateViewportHeight, 120);
+  }, { passive: true });
+  if (window.visualViewport) {
+    window.visualViewport.addEventListener('resize', updateViewportHeight, { passive: true });
+  }
+})();
+</script>
+
 </body>
 </html>
