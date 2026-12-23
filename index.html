@@ -1199,6 +1199,40 @@ html, body {
 }
 </style>
 
+<style id="namiplayer-ios-home-screen-viewport-fix">
+/* На iOS установленный с экрана «Домой» сайт может получать 100dvh
+   без нижней safe-area. Дотягиваем оболочку до физического края,
+   а сам safe-area оставляем внутри нижней панели навигации. */
+html.ios-home-screen,
+html.ios-home-screen body {
+  height: 100vh;
+  min-height: 100vh;
+}
+html.ios-home-screen #app {
+  top: 0;
+  right: 0;
+  bottom: auto;
+  left: 0;
+  width: auto;
+  height: calc(100dvh + env(safe-area-inset-bottom, 0px));
+  min-height: calc(100dvh + env(safe-area-inset-bottom, 0px));
+  max-height: none;
+}
+</style>
+<script id="namiplayer-ios-home-screen-detect">
+(function () {
+  try {
+    var standalone = window.navigator.standalone === true ||
+      (window.matchMedia && (
+        window.matchMedia('(display-mode: standalone)').matches ||
+        window.matchMedia('(display-mode: fullscreen)').matches
+      ));
+    if (standalone) document.documentElement.classList.add('ios-home-screen');
+  } catch (e) {
+    /* Обычный режим браузера продолжает работать с базовой высотой 100dvh. */
+  }
+})();
+</script>
 </head>
 <body>
 <div class="home-mode" id="app">
