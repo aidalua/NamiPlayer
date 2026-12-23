@@ -1221,6 +1221,98 @@ html.ios-home-screen #bottomNav {
 })();
 </script>
 
+
+<style id="namiplayer-mobile-navigation-and-cue-anchor">
+/* На iPhone в режиме «На экран Домой» нижняя панель привязана к краю экрана.
+   Высота панели резервируется в app, safe-area учитывается только один раз. */
+html.ios-home-screen #app {
+  padding-bottom: calc(64px + env(safe-area-inset-bottom, 0px)) !important;
+}
+html.ios-home-screen #bottomNav {
+  position: fixed !important;
+  inset: auto 0 0 0 !important;
+  width: 100% !important;
+  z-index: 12 !important;
+  margin: 0 !important;
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 4px;
+  padding: 4px 12px calc(4px + env(safe-area-inset-bottom, 0px)) !important;
+  border-top: 1px solid rgba(153,181,219,.13);
+}
+html.ios-home-screen #bottomNav .bottom-nav-item {
+  min-height: 55px;
+}
+
+/* Кнопка не зависит от прокрутки списка реплик — всегда находится над видео. */
+#stage .current-cue-fab {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 9;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 36px;
+  padding: 6px 12px;
+  border: 1px solid rgba(177,207,239,.28);
+  border-radius: 999px;
+  background: rgba(13,20,31,.84);
+  color: #e2f1ff;
+  font-size: 12px;
+  font-weight: 650;
+  line-height: 1;
+  box-shadow: 0 5px 18px rgba(0,0,0,.28);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  touch-action: manipulation;
+}
+#stage .current-cue-fab span {
+  font-size: 17px;
+  line-height: .8;
+}
+#stage .current-cue-fab:active { transform: scale(.96); }
+
+/* История прокручивается внутри собственного окна фиксированной высоты.
+   Поэтому добавление новых прошедших реплик больше не сдвигает текущую карточку вниз. */
+#historyLabel {
+  flex: 0 0 18px;
+  min-height: 18px;
+  padding: 2px 4px 1px;
+}
+#historyLabel[hidden] {
+  display: block !important;
+  visibility: hidden;
+}
+#historyCues {
+  flex: 0 0 clamp(56px, 8.5dvh, 74px);
+  height: clamp(56px, 8.5dvh, 74px);
+  min-height: clamp(56px, 8.5dvh, 74px);
+  max-height: clamp(56px, 8.5dvh, 74px);
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+  touch-action: pan-y;
+}
+#historyCues::-webkit-scrollbar { display: none; }
+#historyCues li {
+  padding: 6px 5px 7px;
+  font-size: 13px;
+  line-height: 1.35;
+}
+@media (orientation: landscape) and (max-height: 520px) {
+  #historyCues {
+    flex-basis: 48px;
+    height: 48px;
+    min-height: 48px;
+    max-height: 48px;
+  }
+}
+</style>
+
 </head>
 <body>
 <div class="home-mode" id="app">
@@ -1275,10 +1367,11 @@ html.ios-home-screen #bottomNav {
 <main>
 <section id="stage">
 <video id="v" playsinline="" preload="metadata" webkit-playsinline=""></video>
+<button aria-label="Перейти к текущей реплике" class="current-cue-fab" id="bCurrent" title="Вернуться к текущей реплике" type="button"><span aria-hidden="true">↧</span> К текущей</button>
 <div id="empty"><b>Выберите видео</b><span>Загрузите файл видео и субтитры<br/>или найдите их автоматически через Jimaku</span></div>
 <div aria-label="Перемотка видео" class="seek-overlay" id="seekOverlay" role="group"><div class="time-row"><time id="elapsed">0:00</time><time id="remaining">0:00</time></div><input aria-label="Перемотка видео" disabled="" id="seekbar" max="1000" min="0" step="1" type="range" value="0"/></div><div aria-live="polite" class="player-status" id="bg" role="status"></div></section>
 <section id="panel">
-<div class="cue-toolbar"><div><strong>Реплики</strong><span class="muted"> · </span><span class="muted" id="cueCount">0</span></div><div class="cue-toolbar-actions"><button id="bComprehension" type="button" title="Оценить понятность по твоим колодам">Понятность</button><button id="bCurrent">К текущей</button></div></div>
+<div class="cue-toolbar"><div><strong>Реплики</strong><span class="muted"> · </span><span class="muted" id="cueCount">0</span></div><div class="cue-toolbar-actions"><button id="bComprehension" type="button" title="Оценить понятность по твоим колодам">Понятность</button></div></div>
 <div class="cue-stream" id="cueStream">
 <div class="cue-list-label" hidden="" id="historyLabel">Ранее</div>
 <ol aria-label="Предыдущие реплики" id="historyCues"></ol>
@@ -9342,6 +9435,7 @@ return { timeToMs, stripTags, снятьФуригану, раскрытьСущ
       else if (i > active || active < 0) f.appendChild(node);
     });
     history.appendChild(h); future.appendChild(f);
+    if (followPlayback) history.scrollTop = history.scrollHeight;
     lastListIdx = active;
     updateCueLabels(active);
   }
@@ -10039,6 +10133,7 @@ return { timeToMs, stripTags, снятьФуригану, раскрытьСущ
     }
     lastListIdx = i;
     updateCueLabels(i);
+    if (i > old && followPlayback) history.scrollTop = history.scrollHeight;
     if (followPlayback && document.visibilityState === "visible") {
       var afterTop = current.getBoundingClientRect().top;
       var shift = afterTop - beforeTop;
