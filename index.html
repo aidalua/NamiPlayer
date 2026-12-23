@@ -1167,72 +1167,60 @@ html.no-unknown-underline #line .c.s-unk * { text-decoration-line:none!important
 @media(max-width:520px){.word-sheet{max-height:calc(96dvh - env(safe-area-inset-top));padding-bottom:calc(10px + env(safe-area-inset-bottom));}.word-sheet-scroll{padding-bottom:12px;}}
 </style>
 
-<style id="namiplayer-iphone-fullscreen-fix">
-/* Приложение заполняет динамическую область экрана; safe-area учитывается отдельно. */
-html, body {
+
+
+
+<style id="namiplayer-ios-home-screen-bottom-gap-fix">
+/* iOS Home Screen: avoid a fixed-position app shell. In standalone mode WebKit
+   can place fixed/inset roots above the physical bottom edge when viewport-fit
+   is cover. Use the full standalone viewport and keep the tab bar in flex flow. */
+html.ios-home-screen,
+html.ios-home-screen body {
   width: 100%;
-  height: 100%;
-  min-height: 100%;
+  height: 100vh;
+  min-height: 100vh;
   margin: 0;
   overflow: hidden;
 }
-#app {
-  position: fixed;
-  inset: 0;
+html.ios-home-screen #app {
+  position: relative !important;
+  inset: auto !important;
   width: 100%;
-  height: 100vh;
-  height: 100dvh;
-  max-height: 100dvh;
-  min-height: 0;
+  height: 100vh !important;
+  min-height: 100vh !important;
+  max-height: none !important;
   box-sizing: border-box;
   padding-top: env(safe-area-inset-top);
   padding-right: env(safe-area-inset-right);
-  padding-bottom: 0;
+  padding-bottom: 0 !important;
   padding-left: env(safe-area-inset-left);
   overflow: hidden;
 }
-/* Не добавляем safe-area повторно: оставляем только сам системный нижний inset. */
-#bottomNav {
-  margin-bottom: 0;
+html.ios-home-screen #homeView {
+  flex: 1 1 0;
+  min-height: 0;
+}
+html.ios-home-screen #bottomNav {
+  position: relative;
+  flex: 0 0 auto;
+  margin: 0;
   padding-top: 4px;
-  padding-bottom: max(4px, env(safe-area-inset-bottom, 0px));
-}
-</style>
-
-<style id="namiplayer-ios-home-screen-viewport-fix">
-/* На iOS установленный с экрана «Домой» сайт может получать 100dvh
-   без нижней safe-area. Дотягиваем оболочку до физического края,
-   а сам safe-area оставляем внутри нижней панели навигации. */
-html.ios-home-screen,
-html.ios-home-screen body {
-  height: 100vh;
-  min-height: 100vh;
-}
-html.ios-home-screen #app {
-  top: 0;
-  right: 0;
-  bottom: auto;
-  left: 0;
-  width: auto;
-  height: calc(100dvh + env(safe-area-inset-bottom, 0px));
-  min-height: calc(100dvh + env(safe-area-inset-bottom, 0px));
-  max-height: none;
+  padding-bottom: calc(4px + env(safe-area-inset-bottom, 0px));
 }
 </style>
 <script id="namiplayer-ios-home-screen-detect">
 (function () {
   try {
-    var standalone = window.navigator.standalone === true ||
-      (window.matchMedia && (
-        window.matchMedia('(display-mode: standalone)').matches ||
-        window.matchMedia('(display-mode: fullscreen)').matches
-      ));
-    if (standalone) document.documentElement.classList.add('ios-home-screen');
+    var isStandalone = window.navigator.standalone === true ||
+      (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) ||
+      (window.matchMedia && window.matchMedia('(display-mode: fullscreen)').matches);
+    if (isStandalone) document.documentElement.classList.add('ios-home-screen');
   } catch (e) {
-    /* Обычный режим браузера продолжает работать с базовой высотой 100dvh. */
+    /* Keep the normal Safari layout if standalone detection is unavailable. */
   }
 })();
 </script>
+
 </head>
 <body>
 <div class="home-mode" id="app">
