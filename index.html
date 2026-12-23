@@ -1313,6 +1313,136 @@ html.ios-home-screen #bottomNav .bottom-nav-item {
 }
 </style>
 
+<style id="namiplayer-final-word-card-controls">
+/* Persistent current-cue shortcut: same row as video and subtitle actions, aligned right. */
+#playerHeader .current-cue-header {
+  position: relative;
+  inset: auto;
+  z-index: 3;
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  height: 38px;
+  min-height: 38px;
+  min-width: 0;
+  margin-left: 5px;
+  padding: 0 10px;
+  border: 1px solid rgba(131,193,243,.25);
+  border-radius: 12px;
+  background: rgba(131,193,243,.10);
+  color: #dcecff;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1;
+  white-space: nowrap;
+  box-shadow: none;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  touch-action: manipulation;
+}
+#playerHeader .current-cue-header span { font-size: 16px; line-height: 1; }
+#playerHeader .current-cue-header:active { transform: scale(.97); }
+@media (max-width: 420px) {
+  #playerHeader .current-cue-header { height: 38px; min-height: 38px; padding: 0 8px; margin-left: 3px; gap: 4px; font-size: 10px; }
+  #playerHeader .current-cue-header span { font-size: 15px; }
+}
+
+/* The bottom navigation owns the iPhone safe area. Do not add it a second time here. */
+#playbar {
+  padding: 10px 13px 10px !important;
+  margin: 9px 11px 0 !important;
+}
+@media (max-width: 420px) {
+  #playbar {
+    padding: 8px 8px 8px !important;
+    margin: 8px 9px 0 !important;
+  }
+}
+
+/* Naminori dictionary-card finish: neutral graphite surfaces and the platform's coral action colour. */
+#wBack .word-sheet {
+  color: #eceef4 !important;
+  background: #17171e !important;
+  background-image: none !important;
+  border: 1px solid #2b2b35 !important;
+  box-shadow: 0 -18px 54px rgba(0,0,0,.46) !important;
+}
+#wBack .grab { background: #555560 !important; }
+#wBack .word-topline { color: #d6d6df; }
+#wBack .word-topline .word-icon {
+  background: #22222b !important;
+  border: 1px solid #34343f !important;
+  color: #d0d0da !important;
+  box-shadow: none !important;
+}
+#wBack #wHead { color: #f0f0f4; }
+#wBack #wHead a { color: #ff8a70; border-bottom-color: rgba(255,107,71,.45); }
+#wBack #wMeta .word-chip,
+#wBack #wMeta .nmn-freq-badge,
+#wBack #wMeta .nm-chip {
+  background: #24242d !important;
+  border: 1px solid #34343e !important;
+  color: #c7c7d0 !important;
+  border-radius: 9px;
+}
+#wBack .nmn-dict-source { color: #92929e !important; }
+#wBack .nmn-dict-source b,
+#wBack .nmn-dict-source-main { color: #e0e0e7; }
+#wBack .nmn-dict-group { border-bottom-color: #30303a !important; }
+#wBack .nmn-alt-group { border-top-color: #30303a !important; }
+#wBack .nmn-alt-title,
+#wBack .nmn-ex-jp { color: #e6e6ec !important; }
+#wBack .nmn-gloss,
+#wBack .nmn-ref,
+#wBack .nmn-forms,
+#wBack .nmn-dict-article { color: #d5d5dd !important; }
+#wBack .nmn-note,
+#wBack .nmn-origin,
+#wBack .nmn-ex-ru,
+#wBack .nmn-ex-l,
+#wBack .nmn-forms-l { color: #9999a5 !important; }
+#wBack .word-footer {
+  background: #17171e !important;
+  background-image: none !important;
+  border-top: 1px solid #30303a !important;
+  box-shadow: 0 -10px 18px -8px #17171e !important;
+}
+#wBack .word-footer-row #sDeckQuick {
+  background: #25252f !important;
+  border: 1px solid #373742 !important;
+  color: #dedee6 !important;
+}
+#wBack .word-footer-row #wMine {
+  background: #ff6b47 !important;
+  border: 1px solid #ff6b47 !important;
+  color: #1a0a05 !important;
+  box-shadow: 0 5px 16px rgba(255,107,71,.18) !important;
+}
+#wBack .word-footer .nf-aibtn,
+#wBack .w-tool-row button {
+  background: #24242d !important;
+  border: 1px solid #363640 !important;
+  color: #e1e1e8 !important;
+}
+#wBack .w-deck-status,
+#wBack .w-encounters,
+#wBack .pitch-card {
+  background: #1e1e27 !important;
+  border-color: #32323c !important;
+}
+#wBack .pitch-card-head,
+#wBack .pitch-missing { color: #a4a4b0 !important; }
+#wBack .pitch-svg polyline { stroke: #ff886f !important; }
+#wBack .pitch-svg circle { fill: #ff886f !important; }
+#wBack .pitch-mora-label { color: #d8d8df !important; }
+#wBack #wCtx { background: #20202a !important; color: #a7a7b2 !important; }
+#wBack #wStatus { color: #a7a7b2; }
+#wBack .w-encounters-stat { background: #25252f !important; border-color: #373741 !important; }
+#wBack .w-encounters-stat strong { color: #f0f0f4 !important; }
+</style>
+
 </head>
 <body>
 <div class="home-mode" id="app">
@@ -1326,6 +1456,7 @@ html.ios-home-screen #bottomNav .bottom-nav-item {
 <div class="player-current-title" id="playerTitle">Видео не выбрано</div>
 <span class="sp"></span>
 <span aria-live="polite" id="counter"></span>
+<button aria-label="Перейти к текущей реплике" class="current-cue-fab current-cue-header" id="bCurrent" title="Вернуться к текущей реплике" type="button"><span aria-hidden="true">↧</span> К текущей</button>
 </header>
 <section aria-label="Главная" id="homeView">
 <div class="home-wrap">
@@ -1367,7 +1498,7 @@ html.ios-home-screen #bottomNav .bottom-nav-item {
 <main>
 <section id="stage">
 <video id="v" playsinline="" preload="metadata" webkit-playsinline=""></video>
-<button aria-label="Перейти к текущей реплике" class="current-cue-fab" id="bCurrent" title="Вернуться к текущей реплике" type="button"><span aria-hidden="true">↧</span> К текущей</button>
+
 <div id="empty"><b>Выберите видео</b><span>Загрузите файл видео и субтитры<br/>или найдите их автоматически через Jimaku</span></div>
 <div aria-label="Перемотка видео" class="seek-overlay" id="seekOverlay" role="group"><div class="time-row"><time id="elapsed">0:00</time><time id="remaining">0:00</time></div><input aria-label="Перемотка видео" disabled="" id="seekbar" max="1000" min="0" step="1" type="range" value="0"/></div><div aria-live="polite" class="player-status" id="bg" role="status"></div></section>
 <section id="panel">
@@ -10547,9 +10678,10 @@ return { timeToMs, stripTags, снятьФуригану, раскрытьСущ
   function openPhraseMine() {
     if (!st.cur) return;
     if (!S.token) { openSettings(); toast("Сначала вставьте токен Naminori", true); return; }
+    var resumeAfterClose = !v.paused && !v.ended;
     v.pause(); prepareCapture();
     var cur = st.cur;
-    wordState = { pos: 0, len: cur.flat.length, hit: null, written: "", cue: cur.cue, flat: cur.flat, busy: false, done: false, cardStatus: null };
+    wordState = { pos: 0, len: cur.flat.length, hit: null, written: "", cue: cur.cue, flat: cur.flat, busy: false, done: false, cardStatus: null, resumeAfterClose: resumeAfterClose };
     $("#wReading").textContent = ""; $("#wAccent").textContent = "";
     $("#wHead").textContent = cur.flat;
     $("#wMeta").innerHTML = '<span class="word-chip">Фраза целиком</span>';
@@ -11354,15 +11486,16 @@ return { timeToMs, stripTags, снятьФуригану, раскрытьСущ
   });
 
   async function onWord(pos) {
-    v.pause();
-    prepareCapture();
     var cur = st.cur;
     if (!cur || pos < 0 || pos >= cur.flat.length) return;
+    var resumeAfterClose = !v.paused && !v.ended;
+    v.pause();
+    prepareCapture();
     var N = window.NMN_SENSE || {};
     var q = cur.flat.slice(pos, pos + 24);
     if (N.cutAtWordEnd) q = N.cutAtWordEnd(q);
     if (!q) q = cur.flat.slice(pos, pos + 1);
-    wordState = { pos: pos, len: 1, hit: null, written: "", cue: cur.cue, flat: cur.flat, busy: false, done: false, cardStatus: null };
+    wordState = { pos: pos, len: 1, hit: null, written: "", cue: cur.cue, flat: cur.flat, busy: false, done: false, cardStatus: null, resumeAfterClose: resumeAfterClose };
     updateWordDeckBadge(wordState);
     if (S.token) {
       var cachedWord = NF.getStatusAt(cur.flat, pos);
@@ -11512,13 +11645,20 @@ return { timeToMs, stripTags, снятьФуригану, раскрытьСущ
     el.textContent = msg || "";
     el.className = cls || "";
   }
-  function closeWord() {
+  function closeWord(resumePlayback) {
+    var shouldResume = resumePlayback !== false && !!(wordState && wordState.resumeAfterClose);
     $("#wBack").hidden = true;
     wordState = null;
     wordAudioSerial++;
     if (wordAudio) { try { wordAudio.pause(); wordAudio.currentTime = 0; } catch (e) {} wordAudio = null; }
     if (wordAudioUrl) { URL.revokeObjectURL(wordAudioUrl); wordAudioUrl = ""; }
     clearHl();
+    if (shouldResume && v && !v.ended) {
+      try {
+        var playRequest = v.play();
+        if (playRequest && typeof playRequest.catch === "function") playRequest.catch(function () {});
+      } catch (e) {}
+    }
   }
   async function playWordAudio() {
     var state = wordState;
@@ -11544,8 +11684,8 @@ return { timeToMs, stripTags, снятьФуригану, раскрытьСущ
   }
   $("#wAudio").onclick = playWordAudio;
   $("#wSpark").onclick = function () { $("#wArticle").scrollIntoView({ behavior: "smooth", block: "start" }); };
-  $("#wMovie").onclick = function () { var i = wordState && wordState.cue ? st.cues.indexOf(wordState.cue) : -1; closeWord(); if (i >= 0) playCue(i, false); };
-  $("#sDeckQuick").onclick = function () { $("#wBack").hidden = true; openSettings(); };
+  $("#wMovie").onclick = function () { var i = wordState && wordState.cue ? st.cues.indexOf(wordState.cue) : -1; closeWord(false); if (i >= 0) playCue(i, false); };
+  $("#sDeckQuick").onclick = function () { closeWord(); openSettings(); };
 
   $("#wClose").onclick = closeWord;
   $("#wBack").addEventListener("click", function (e) { if (e.target === this) closeWord(); });
