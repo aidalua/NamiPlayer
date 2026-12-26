@@ -309,9 +309,9 @@ button:focus-visible{outline:2px solid rgba(139,199,255,.85);outline-offset:3px}
 .mkv-poster{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#000;z-index:3;pointer-events:none}
 #v[hidden]{display:none}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+
 </style>
 <style>
-
 /* UX refinement: compact dynamic subtitle card and settings sections */
 #currentCue{padding:18px 20px 12px;margin-bottom:12px}
 #line{height:auto!important;min-height:0!important;max-height:none!important;overflow:visible!important;padding:0 0 7px!important;line-height:1.48!important;}
@@ -443,6 +443,7 @@ input[type=number]::-webkit-inner-spin-button,input[type=number]::-webkit-outer-
 .sheet input,.sheet textarea,.sheet select{font-size:16px}
 video,canvas{max-width:100%}
 ::selection{background:rgba(131,193,243,.35)}
+
 </style>
 <style>
 /* Разметка субтитров: статус слова, грамматика, фуригана, перевод */
@@ -543,6 +544,7 @@ html.perf-lite #stage~*,html.perf-lite main *{box-shadow:none!important;text-sha
 #onlineView .on-stream-help{font-size:11px;line-height:1.55;color:#8392a8;margin-top:8px}
 #onlineView .on-stream-actions{display:flex;justify-content:flex-end;margin-top:10px}
 @media(max-width:420px){#onlineView .on-stream-actions button{width:100%}}
+
 </style>
 <style id="onlineCatalogStyles">
 #onlineView .on-catalog-search-row{display:flex;gap:8px;margin-top:12px}
@@ -569,6 +571,7 @@ html.perf-lite #stage~*,html.perf-lite main *{box-shadow:none!important;text-sha
 #onlineView .on-catalog-muted{font-size:12px;line-height:1.5;color:#8f9db2;padding:12px 2px}
 #onlineView .on-catalog-busy{opacity:.65;pointer-events:none}
 @media(max-width:420px){#onlineView .on-catalog-search-row{flex-direction:column}#onlineView .on-catalog-search-row button{width:100%}#onlineView .on-catalog-detail-head{align-items:flex-start}#onlineView .on-archive-file{align-items:flex-start;flex-direction:column}#onlineView .on-archive-file button{width:100%}}
+
 </style>
 <style id="onlineFeedStyles">
 #onlineView .on-feed-form{display:flex;gap:8px;align-items:stretch;margin-top:10px}
@@ -595,6 +598,7 @@ html.perf-lite #stage~*,html.perf-lite main *{box-shadow:none!important;text-sha
 #onlineView .on-feed-actions{display:flex;gap:7px;flex-wrap:wrap;margin-top:8px}
 #onlineView .on-feed-badge{display:inline-flex;align-self:flex-start;border-radius:999px;padding:3px 7px;font-size:10px;background:rgba(102,184,145,.1);border:1px solid rgba(102,184,145,.2);color:#9fe0bf}
 @media(max-width:420px){#onlineView .on-feed-form{flex-direction:column}#onlineView .on-feed-form button{width:100%}#onlineView .on-feed-result{gap:8px}#onlineView .on-feed-poster{width:54px;height:76px}}
+
 </style>
 <style id="onlineProviderStyles">
 #onlineView .on-provider-form{display:flex;gap:8px;align-items:stretch;margin-top:10px}
@@ -623,6 +627,7 @@ html.perf-lite #stage~*,html.perf-lite main *{box-shadow:none!important;text-sha
 #onlineView .on-provider-schema summary{font-size:12px;color:#b9c9df;cursor:pointer}
 #onlineView .on-provider-schema pre{white-space:pre;overflow:auto;max-height:300px;padding:10px;border-radius:10px;background:#0b111c;color:#c7d7ec;font-size:10px;line-height:1.45}
 @media(max-width:420px){#onlineView .on-provider-form{flex-direction:column}#onlineView .on-provider-form button{width:100%}#onlineView .on-provider-episode-head{align-items:flex-start;flex-direction:column}#onlineView .on-provider-episode-head button{width:100%}}
+
 </style>
 <style id="onlineCommonsStyles">
 #onlineView .on-commons-search-row{display:flex;gap:8px;align-items:stretch;margin-top:10px}
@@ -639,6 +644,7 @@ html.perf-lite #stage~*,html.perf-lite main *{box-shadow:none!important;text-sha
 #onlineView .on-commons-actions a:hover{text-decoration:underline}
 #onlineView .on-commons-empty{color:#98a6bb;font-size:12px;padding:12px;border:1px dashed rgba(145,176,220,.2);border-radius:11px}
 @media(max-width:480px){#onlineView .on-commons-search-row{flex-direction:column}#onlineView .on-commons-search-row button{width:100%}}
+
 </style>
 <style id="onlineAddonStyles">
 #onlineView .on-stremio-add-row,#onlineView .on-stremio-search-row{display:flex;gap:8px;margin-top:12px}
@@ -668,6 +674,7 @@ html.perf-lite #stage~*,html.perf-lite main *{box-shadow:none!important;text-sha
 #onlineView .on-addon-muted{color:#91a0b7;font-size:12px;padding:8px 0}
 #onlineView .on-addon-error{color:#ffb1aa}
 @media(max-width:520px){#onlineView .on-stremio-add-row,#onlineView .on-stremio-search-row{flex-direction:column}#onlineView .on-addon-card{gap:8px}#onlineView .on-addon-card img{width:64px;height:92px}}
+
 </style>
 <style id="yuzonoRepositoryStyles">
 #onlineView .on-yuzono-search-row{display:flex;gap:9px;margin-top:12px}
@@ -693,6 +700,7 @@ html.perf-lite #stage~*,html.perf-lite main *{box-shadow:none!important;text-sha
 #onlineView .on-yuzono-error{color:#ffb1aa}
 #onlineView #onlineYuzonoSection code{font-size:.92em;color:#d4e4ff}
 @media(max-width:520px){#onlineView .on-yuzono-search-row{flex-direction:column}#onlineView .on-yuzono-search-row select{max-width:none;width:100%}#onlineView .on-yuzono-list{grid-template-columns:1fr}}
+
 </style>
 <style id="namiHianimeStyles">
 #onlineView #namiHianimeSection .nh-api-row{display:flex;gap:8px;align-items:stretch;margin:10px 0 12px}
@@ -735,6 +743,7 @@ html.perf-lite #stage~*,html.perf-lite main *{box-shadow:none!important;text-sha
 #namiAnimeEmbedFrame{border:0;width:100%;flex:1;min-height:0;background:#000}
 #namiAnimeEmbedOverlay .nh-embed-note{padding:7px 12px;background:#111a29;color:#93a5bd;font-size:11px;border-top:1px solid rgba(150,180,220,.12)}
 @media(max-width:520px){#onlineView #namiHianimeSection .nh-api-row,#onlineView #namiHianimeSection .nh-search-row{flex-direction:column}#onlineView #namiHianimeSection .nh-results{grid-template-columns:repeat(2,minmax(0,1fr))}#namiAnimeEmbedOverlay .nh-embed-toolbar{gap:6px;padding:8px}#namiAnimeEmbedOverlay .nh-embed-toolbar button,#namiAnimeEmbedOverlay .nh-embed-toolbar a{padding:7px 8px}}
+
 </style>
 <style id="namiSourceHubStyles">
 #onlineView .on-hub-intro{border-color:rgba(95,165,240,.3);background:linear-gradient(145deg,rgba(28,48,75,.48),rgba(14,22,36,.75))}
@@ -757,6 +766,7 @@ html.perf-lite #stage~*,html.perf-lite main *{box-shadow:none!important;text-sha
 #onlineView .on-repos{display:flex;flex-direction:column;gap:7px}
 #onlineView .on-provider-small{font-size:11px;line-height:1.45;color:#90a5c1}
 @media(max-width:720px){#onlineView .on-hub-grid{grid-template-columns:1fr}#onlineView .on-hub-input-row{flex-direction:column}#onlineView .on-hub-input-row button{width:100%}}
+
 </style>
 <style id="namiplayer-redesign">
 :root{--nami-accent:#83bff0;--nami-accent-2:#b3d9fa;--nami-panel:rgba(25,33,49,.92);--nami-border:rgba(158,185,224,.13)}
@@ -906,6 +916,7 @@ html.perf-lite #stage~*,html.perf-lite main *{box-shadow:none!important;text-sha
  .bottom-nav-item svg{width:19px;height:19px}
  #playbar{padding:3px 8px}
 }
+
 </style>
 <style>
 /* ---------- Refined Naminori-like player controls ---------- */
@@ -991,6 +1002,7 @@ html.perf-lite #stage~*,html.perf-lite main *{box-shadow:none!important;text-sha
 #sPlayerPanel .volume-control>span{text-align:left}
 #sPlayerPanel #volume{display:block;width:100%!important;max-width:100%;box-sizing:border-box}
 #sPlayerPanel .speed-control>span{text-align:left}
+
 </style>
 <style id="naminori-control-bar-unified">
 /* Единая палитра и ровная сетка панели управления */
@@ -1113,6 +1125,7 @@ html.perf-lite #stage~*,html.perf-lite main *{box-shadow:none!important;text-sha
   #playbar #bClose{width:40px;height:40px;min-width:40px !important;min-height:40px}
   #playbar #bSet{width:42px;height:42px;min-width:42px !important;min-height:42px}
 }
+
 </style>
 
 
@@ -1122,6 +1135,7 @@ html.perf-lite #stage~*,html.perf-lite main *{box-shadow:none!important;text-sha
 .cue-toolbar-actions{display:flex;align-items:center;gap:7px}.cue-toolbar-actions button{white-space:nowrap}.cue-toolbar #bComprehension{border:1px solid rgba(131,193,243,.25);background:rgba(131,193,243,.08);color:var(--text,#e6eff9);border-radius:9px;padding:7px 10px;font:inherit;font-size:11px}.cue-toolbar #bComprehension:disabled{opacity:.55}
 .w-deck-status{display:inline-flex;align-items:center;width:max-content;max-width:100%;margin:7px 0 9px;padding:5px 9px;border-radius:20px;background:rgba(131,193,243,.09);border:1px solid rgba(131,193,243,.17);font-size:11px;color:var(--muted,#a9bdd3)}.w-deck-status[data-state="known"],.w-deck-status[data-state="learning"],.w-deck-status[data-state="new"]{color:#b9d9f3;background:rgba(131,193,243,.11)}.w-tool-row{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin:12px 0 8px}.w-tool-row button{border:1px solid rgba(131,193,243,.22);background:rgba(131,193,243,.075);color:var(--text,#e6eff9);padding:8px 11px;border-radius:10px;font:inherit;font-size:12px}.w-tool-row span{font-size:10px;color:var(--muted,#8d9db3)}.w-encounters{margin:12px 0;padding:13px;border:1px solid rgba(131,193,243,.14);border-radius:13px;background:rgba(131,193,243,.035)}.w-encounters-title{font-size:12px;font-weight:750;color:var(--text,#e7eef8);margin-bottom:8px}.w-encounters-summary{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:8px}.w-encounters-stat{display:grid;gap:2px}.w-encounters-stat strong{font-size:17px;color:var(--accent,#83c1f3);font-variant-numeric:tabular-nums}.w-encounters-stat small{font-size:10px;color:var(--muted,#93a2b8)}.w-encounter-example{padding:9px 0;border-top:1px solid rgba(131,193,243,.10)}.w-encounter-example:first-of-type{border-top:0}.w-encounter-jp{font-size:13px;line-height:1.6;color:var(--text,#edf3fb)}.w-encounter-meta{font-size:10px;color:var(--muted,#8d9db3);margin-top:3px}.w-encounters-empty{font-size:11px;line-height:1.5;color:var(--muted,#93a2b8)}.morph-table{display:grid;gap:6px;margin-top:10px}.morph-row{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1fr);gap:8px;padding:8px 9px;border:1px solid rgba(131,193,243,.12);border-radius:9px;font-size:12px}.morph-row.is-selected{border-color:rgba(131,193,243,.48);background:rgba(131,193,243,.10)}.morph-row span{min-width:0;overflow-wrap:anywhere}.morph-row .morph-pos{color:var(--muted,#93a2b8);font-size:10px}.morph-row .morph-lemma{color:var(--accent,#83c1f3)}.morph-caption{font-size:11px;color:var(--muted,#93a2b8);margin-top:8px;line-height:1.5}
 @media(max-width:520px){.cue-toolbar-actions{gap:5px}.cue-toolbar #bComprehension{padding:7px 8px;font-size:10px}.home-comprehension-card{padding:12px}.morph-row{grid-template-columns:1fr 1fr}.morph-row .morph-lemma{grid-column:1/-1}}
+
 </style>
 
 <style id="nmn-dictionary-layout-fix">
@@ -1150,6 +1164,7 @@ html.perf-lite #stage~*,html.perf-lite main *{box-shadow:none!important;text-sha
  .word-footer-row{grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);}
 }
 @media(min-width:720px){.word-sheet{width:min(760px,calc(100vw - 36px));max-height:min(88dvh,900px);border-radius:24px;}}
+
 </style>
 <style id="nmn-user-display-preferences">
 html.no-unknown-underline #line .c.s-unk,
@@ -1165,6 +1180,7 @@ html.no-unknown-underline #line .c.s-unk * { text-decoration-line:none!important
 .word-footer{flex:0 0 auto;position:relative;bottom:auto;margin-top:8px;}
 @media(min-width:720px){#wBack{align-items:center;padding:18px;}.word-sheet{max-height:min(90dvh,920px);}}
 @media(max-width:520px){.word-sheet{max-height:calc(96dvh - env(safe-area-inset-top));padding-bottom:calc(10px + env(safe-area-inset-bottom));}.word-sheet-scroll{padding-bottom:12px;}}
+
 </style>
 
 
@@ -1207,6 +1223,7 @@ html.ios-home-screen #bottomNav {
   padding-top: 4px;
   padding-bottom: calc(4px + env(safe-area-inset-bottom, 0px));
 }
+
 </style>
 <script id="namiplayer-ios-home-screen-detect">
 (function () {
@@ -1219,6 +1236,7 @@ html.ios-home-screen #bottomNav {
     /* Keep the normal Safari layout if standalone detection is unavailable. */
   }
 })();
+
 </script>
 
 
@@ -1311,6 +1329,7 @@ html.ios-home-screen #bottomNav .bottom-nav-item {
     max-height: 48px;
   }
 }
+
 </style>
 
 <style id="namiplayer-final-word-card-controls">
@@ -1362,6 +1381,7 @@ html.ios-home-screen #bottomNav .bottom-nav-item {
 }
 
 /* Dictionary/meaning window: use the original unified blue styling defined above. */
+
 </style>
 
 
@@ -1373,6 +1393,319 @@ html.ios-home-screen #bottomNav .bottom-nav-item {
 #namiUpdateNotice span{color:#aebbd0;font-size:12px}
 #namiUpdateNotice button{border:1px solid #79bdf5;border-radius:12px;background:#79bdf5;color:#071421;font-weight:650;padding:9px 12px;white-space:nowrap;font-size:13px}
 #namiUpdateNotice .nami-update-dismiss{background:transparent;color:#c7d5e8;border-color:rgba(180,204,235,.2);padding:7px 9px}
+
+</style>
+<style id="namiplayer-visual-themes-and-word-card">
+/* User-selected two-colour theme. Values are applied by 08-visual-theme.js. */
+html,body{background:var(--nmn-bg)!important;color:var(--nmn-text)!important}
+body{background:radial-gradient(130% 85% at 50% -18%,var(--nmn-surface-raised) 0%,var(--nmn-bg) 70%)!important}
+#app{background:transparent!important}
+#playerHeader,header{background:var(--nmn-surface)!important;border-color:var(--nmn-border)!important}
+#panel{background:linear-gradient(180deg,var(--nmn-surface-soft),var(--nmn-bg))!important}
+#homeView{background:radial-gradient(ellipse at 82% 0%,var(--nmn-accent-soft),transparent 40%),var(--nmn-bg)!important}
+#transport{background:linear-gradient(180deg,var(--nmn-surface),var(--nmn-bg))!important;border-color:var(--nmn-border)!important}
+#playbar{background:linear-gradient(180deg,var(--nmn-surface-raised),var(--nmn-surface))!important;border-color:var(--nmn-border)!important}
+#currentCue,.home-stat,.home-continue-card,.home-comprehension-card,.home-recent-card{background:var(--nmn-surface-raised)!important;border-color:var(--nmn-border)!important}
+#currentCue{box-shadow:0 12px 32px rgba(0,0,0,.2),inset 0 1px 0 rgba(255,255,255,.025)!important}
+#playerHeader .icon-action,.player-settings-shortcut,.current-cue-header,.cue-toolbar button,.cue-actions button{background:var(--nmn-accent-soft)!important;border-color:var(--nmn-accent-border)!important;color:var(--nmn-accent)!important}
+button.pri,#playbar button.play,#wMine,.home-open-button,.on-primary,.subs-action{background:var(--nmn-accent)!important;border-color:var(--nmn-accent)!important;color:var(--nmn-accent-text)!important}
+button:not(.pri):not(#wMine),.sheet button:not(.pri),.word-sheet button:not(.pri){border-color:var(--nmn-border)}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline-color:var(--nmn-accent)!important}
+#seekbar{accent-color:var(--nmn-accent)!important}
+#line .c:active,#wHead a,.nmn-kanji-items a,.yomitan-article a,.nmx-senses__more{color:var(--nmn-accent)!important}
+#line .c.hl{background:rgba(var(--nmn-accent-rgb),.2)!important;box-shadow:0 0 0 1px rgba(var(--nmn-accent-rgb),.27)!important}
+#toast{background:var(--nmn-surface-raised)!important;border:1px solid var(--nmn-border)!important}
+.sheet,.word-sheet,.settings-sheet,.subs-sheet{background:linear-gradient(155deg,var(--nmn-surface-raised),var(--nmn-surface) 70%,var(--nmn-bg))!important;border-color:var(--nmn-border)!important}
+.sheet input,.sheet textarea,.sheet select{background:var(--nmn-input)!important;border-color:var(--nmn-border)!important;color:var(--nmn-text)!important}
+.settings-page-head h2,.subs-sheet-head h2,.settings-panel-intro strong,.settings-group>summary,.settings-group-body h3{color:var(--nmn-text)!important}
+.settings-page-head p,.settings-panel-intro span,.settings-group>summary small,.settings-group-body .hint{color:var(--nmn-muted)!important}
+.settings-group{background:var(--nmn-surface-soft)!important;border-color:var(--nmn-border)!important}
+.settings-group[open]>summary{background:var(--nmn-accent-soft)!important;border-color:var(--nmn-border)!important}
+.settings-group-body .t,.setting-volume-row{background:rgba(var(--nmn-bg-rgb),.42)!important;border-color:var(--nmn-border)!important;color:var(--nmn-text)!important}
+.settings-close,.word-icon,.mute-toggle{background:var(--nmn-accent-soft)!important;border-color:var(--nmn-accent-border)!important;color:var(--nmn-accent)!important}
+.settings-close{border:1px solid var(--nmn-accent-border)!important}
+#bottomNav{background:var(--nmn-surface)!important;border-color:var(--nmn-border)!important}
+.bottom-nav-item{color:var(--nmn-muted)!important}
+.bottom-nav-item.active{color:var(--nmn-accent)!important}
+
+/* Theme picker */
+.theme-presets{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.theme-preset{display:flex;align-items:center;gap:10px;min-width:0;min-height:62px;padding:9px 10px!important;border:1px solid var(--nmn-border)!important;border-radius:13px!important;background:rgba(var(--nmn-bg-rgb),.38)!important;text-align:left;color:var(--nmn-text)!important;box-shadow:none!important}
+.theme-preset.is-active{border-color:var(--nmn-accent)!important;background:var(--nmn-accent-soft)!important;box-shadow:inset 0 0 0 1px rgba(var(--nmn-accent-rgb),.12)!important}
+.theme-preset-swatches{display:flex;flex-direction:column;flex:none;gap:4px;width:28px;height:36px;padding:4px;border:1px solid rgba(255,255,255,.15);border-radius:8px;background:var(--swatch-bg)}
+.theme-preset-swatches i{display:block;width:100%;height:11px;border-radius:4px;background:var(--swatch-accent)}
+.theme-preset-swatches i:first-child{background:var(--swatch-bg);border:1px solid rgba(255,255,255,.22)}
+.theme-preset-copy{display:flex;flex:1;flex-direction:column;gap:3px;min-width:0}
+.theme-preset-copy strong{font-size:11px;line-height:1.25;font-weight:700;color:var(--nmn-text)}
+.theme-preset-copy small{font-size:9px;line-height:1.3;color:var(--nmn-muted)}
+.theme-preset-check{display:grid;place-items:center;flex:none;width:18px;height:18px;border-radius:50%;background:var(--nmn-accent);color:var(--nmn-accent-text);font-size:11px;font-weight:800;opacity:0;transform:scale(.8);transition:opacity .15s,transform .15s}
+.theme-preset.is-active .theme-preset-check{opacity:1;transform:scale(1)}
+.theme-custom-card{padding:13px;border:1px solid var(--nmn-border);border-radius:14px;background:rgba(var(--nmn-bg-rgb),.34)}
+.theme-custom-heading{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:12px}
+.theme-custom-heading>div{display:flex;flex-direction:column;gap:3px}
+.theme-custom-heading strong{font-size:12px;color:var(--nmn-text)}
+.theme-custom-heading small{font-size:10px;color:var(--nmn-muted)}
+.theme-custom-badge{padding:4px 8px;border-radius:99px;background:var(--nmn-accent-soft);color:var(--nmn-accent);font-size:9px;font-weight:750}
+.theme-color-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.theme-color-control{display:flex;flex-direction:column;gap:7px;min-width:0;color:var(--nmn-muted);font-size:10px;font-weight:650}
+.theme-color-control input[type=color]{display:block;width:100%;height:39px;margin:0;padding:4px;border:1px solid var(--nmn-border);border-radius:10px;background:var(--nmn-surface);cursor:pointer}
+.theme-custom-preview{display:flex;align-items:center;gap:9px;min-height:38px;margin-top:12px;padding:8px 10px;border:1px solid var(--nmn-accent-border);border-radius:10px;background:var(--preview-bg);color:rgba(255,255,255,.68);font-size:10px}
+.theme-custom-preview i{width:24px;height:10px;border-radius:99px;background:var(--preview-accent)}
+.theme-custom-preview b{color:var(--preview-accent);font-size:10px;font-weight:700}
+@media(max-width:390px){.theme-presets{grid-template-columns:1fr}.theme-preset{min-height:55px}}
+
+/* Dictionary sheet: hierarchy, source blocks, examples and a stable action footer. */
+.word-sheet{padding:9px 18px calc(13px + env(safe-area-inset-bottom))!important;border-radius:27px 27px 0 0!important;box-shadow:0 -22px 65px rgba(0,0,0,.4)!important}
+.word-topline{display:flex;align-items:center;gap:7px;min-height:48px;padding:0 0 9px;border-bottom:1px solid var(--nmn-border);color:var(--nmn-muted)}
+.word-modal-kicker{font-size:9px;font-weight:800;letter-spacing:.13em;color:var(--nmn-muted)}
+.word-topline .grow{flex:1}
+.word-icon{width:38px!important;height:38px!important;min-width:38px!important;min-height:38px!important;padding:0!important;border:1px solid var(--nmn-accent-border)!important;border-radius:50%!important;background:var(--nmn-accent-soft)!important;color:var(--nmn-accent)!important;font-size:17px!important;box-shadow:none!important}
+.word-icon.close{font-size:22px!important}
+.word-sheet-scroll{padding:12px 1px 17px!important;scrollbar-width:thin;scrollbar-color:var(--nmn-accent-border) transparent}
+.word-hero{padding:2px 3px 15px;margin-bottom:15px;border-bottom:1px solid var(--nmn-border)}
+#wHead{margin:2px 0 8px!important;font-size:clamp(38px,9vw,54px)!important;font-weight:720!important;line-height:1.12!important;letter-spacing:.005em!important;color:var(--nmn-text)!important}
+.word-reading-wrap{display:flex;align-items:center;gap:5px;min-height:27px;margin:0 0 7px;color:var(--nmn-muted)}
+.word-reading{font-size:17px!important;font-weight:550;letter-spacing:.025em}
+.word-reading-wrap sup{color:var(--nmn-accent)!important;font-size:11px}
+#wPitch{margin:8px 0 10px}
+.pitch-card{border-color:var(--nmn-border)!important;background:var(--nmn-accent-soft)!important;box-shadow:none!important}
+.pitch-card-head{color:var(--nmn-muted)!important}
+.pitch-card-head b{background:var(--nmn-accent-soft)!important;border-color:var(--nmn-accent-border)!important;color:var(--nmn-accent)!important}
+.pitch-svg polyline{stroke:var(--nmn-accent)!important}
+.pitch-svg circle{fill:var(--nmn-accent)!important}
+.pitch-mora-label{color:var(--nmn-text)!important}
+.pitch-missing{border-color:var(--nmn-border)!important;background:var(--nmn-surface-soft)!important;color:var(--nmn-muted)!important}
+#wMeta{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin:10px 0 8px!important}
+.word-chip,.nmn-freq-badge,.nm-chip,.nmn-pos{padding:4px 9px!important;border:1px solid var(--nmn-border)!important;border-radius:999px!important;background:var(--nmn-accent-soft)!important;color:var(--nmn-text)!important;font-size:10px!important;line-height:1.4!important}
+.nmn-pos{color:var(--nmn-accent)!important}
+.w-deck-status{display:inline-flex!important;align-items:center;gap:6px;max-width:100%;margin:7px 0 0!important;padding:5px 9px!important;border:1px solid var(--nmn-border)!important;border-radius:999px!important;background:var(--nmn-surface-soft)!important;color:var(--nmn-muted)!important;font-size:10px!important;line-height:1.35}
+.w-deck-status[data-state="known"],.w-deck-status[data-state="learning"],.w-deck-status[data-state="new"]{border-color:var(--nmn-accent-border)!important;background:var(--nmn-accent-soft)!important;color:var(--nmn-accent)!important}
+.word-section-heading{display:flex;align-items:center;gap:10px;margin:0 3px 8px;color:var(--nmn-muted);font-size:9px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+.word-section-rule{height:1px;flex:1;background:var(--nmn-border)}
+#wArticle{min-width:0}
+.nmn-dict-group{padding:13px!important;margin:0 0 10px!important;border:1px solid var(--nmn-border)!important;border-radius:15px!important;background:var(--nmn-surface-soft)!important}
+.nmn-dict-source-row{display:flex!important;align-items:center!important;justify-content:space-between!important;gap:10px!important;margin:0 0 9px!important;padding:0 0 8px;border-bottom:1px solid var(--nmn-border)}
+.nmn-dict-source{display:flex!important;align-items:center;flex-wrap:wrap;justify-content:flex-start!important;gap:6px!important;margin:0!important;color:var(--nmn-muted)!important;font-size:10px!important;letter-spacing:.025em}
+.nmn-dict-source b{color:var(--nmn-text)!important;font-size:10px;font-weight:750!important}
+.nmn-dict-source>span{display:flex;align-items:center;flex-wrap:wrap;gap:4px}
+.nmn-dict-mine{flex:none!important;min-height:29px!important;padding:5px 9px!important;border:1px solid var(--nmn-accent-border)!important;border-radius:999px!important;background:var(--nmn-accent-soft)!important;color:var(--nmn-accent)!important;font-size:9px!important;font-weight:750!important;white-space:normal!important}
+.nmn-dict-article,.yomitan-article{color:var(--nmn-text)!important;font-size:14px!important;line-height:1.62!important}
+.nmn-gloss{display:block;margin:7px 0!important;color:var(--nmn-text)!important;font-size:15px!important;line-height:1.58!important}
+.nmn-num{color:var(--nmn-accent)!important;font-size:11px!important}
+.nmn-chips{gap:5px!important;margin:7px 0!important}
+.nmn-dict-article p,.yomitan-article p{margin:6px 0 9px!important;color:var(--nmn-text)!important;line-height:1.62!important}
+.nmn-ex-l,.nmn-forms-l{margin:13px 0 7px!important;color:var(--nmn-muted)!important;font-size:10px!important;font-weight:750;letter-spacing:.04em}
+.nmn-ex{display:block;margin:6px 0 9px!important;padding:10px 11px!important;border:1px solid var(--nmn-border);border-left:2px solid var(--nmn-accent);border-radius:11px;background:var(--nmn-surface)!important;font-size:14px!important;line-height:1.55!important}
+.nmn-ex-jp{color:var(--nmn-text)!important;font-size:16px!important;line-height:1.65!important}
+.nmn-ex-ru{margin-top:4px!important;color:var(--nmn-muted)!important;font-size:12px!important;line-height:1.5!important}
+.yomitan-article [data-yomi="example-sentence"]{padding:10px 11px!important;margin:8px 0!important;border:1px solid var(--nmn-border)!important;border-left:2px solid var(--nmn-accent)!important;border-radius:11px!important;background:var(--nmn-surface)!important}
+.yomitan-article [data-yomi="example-sentence-a"]{color:var(--nmn-text)!important;font-size:14px;font-weight:650}
+.yomitan-article [data-yomi="example-sentence-b"]{color:var(--nmn-muted)!important;font-size:12px}
+.yomitan-article [data-yomi="example-keyword"]{color:var(--nmn-accent)!important}
+.yomitan-article [data-yomi="part-of-speech-info"],.yomitan-article .tag{background:var(--nmn-accent-soft)!important;color:var(--nmn-muted)!important}
+.nmn-note,.nmn-origin,.nmn-ref,.nmn-forms{color:var(--nmn-muted)!important}
+.nmn-alt-group{border-color:var(--nmn-border)!important}
+.nmn-alt-title{color:var(--nmn-text)!important}
+#wCtx{display:none!important;margin:12px 0 7px!important;padding:10px 12px!important;border:1px solid var(--nmn-border);border-radius:12px;background:var(--nmn-surface)!important;color:var(--nmn-muted)!important;font-size:12px!important;line-height:1.55!important}
+#wStatus{color:var(--nmn-muted)!important}
+.w-tool-row{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:12px 0!important;padding:10px 11px;border:1px solid var(--nmn-border);border-radius:12px;background:var(--nmn-surface-soft)}
+.w-tool-row button{border:1px solid var(--nmn-accent-border)!important;background:var(--nmn-accent-soft)!important;color:var(--nmn-accent)!important;border-radius:999px!important;font-size:10px!important}
+.w-tool-row span{color:var(--nmn-muted)!important;font-size:10px!important}
+.w-encounters{margin:12px 0!important;padding:12px!important;border:1px solid var(--nmn-border)!important;border-radius:14px!important;background:var(--nmn-surface-soft)!important}
+.w-encounters-title{color:var(--nmn-text)!important}
+.w-encounters-stat strong{color:var(--nmn-accent)!important}
+.w-encounters-stat small,.w-encounter-meta,.w-encounters-empty{color:var(--nmn-muted)!important}
+.w-encounter-example{border-color:var(--nmn-border)!important}
+.w-encounter-jp{color:var(--nmn-text)!important}
+.word-footer{margin:8px -18px -13px!important;padding:12px 18px calc(12px + env(safe-area-inset-bottom))!important;border-top:1px solid var(--nmn-border)!important;background:linear-gradient(180deg,rgba(var(--nmn-bg-rgb),.93),var(--nmn-surface) 28%)!important;box-shadow:0 -10px 22px rgba(0,0,0,.12)!important}
+#wSourceLine{margin:0 0 9px!important;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--nmn-muted)!important;font-size:10px!important;line-height:1.4}
+.word-footer .nf-aibtn{min-height:31px!important;margin:0 0 8px!important;padding:5px 10px!important;border:1px solid var(--nmn-border)!important;border-radius:999px!important;background:var(--nmn-surface-soft)!important;color:var(--nmn-muted)!important;font-size:10px!important}
+.word-footer-row{grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr)!important;gap:9px!important}
+#sDeckQuick{min-height:54px!important;border:1px solid var(--nmn-border)!important;border-radius:18px!important;background:var(--nmn-surface-raised)!important;color:var(--nmn-text)!important;font-size:12px!important}
+#wMine{min-height:54px!important;border:0!important;border-radius:18px!important;background:var(--nmn-accent)!important;color:var(--nmn-accent-text)!important;font-size:14px!important;font-weight:750!important;box-shadow:0 7px 20px rgba(var(--nmn-accent-rgb),.16)!important}
+#wEdit{margin:12px 0!important;padding:10px 11px;border:1px solid var(--nmn-border);border-radius:12px;background:var(--nmn-surface-soft);color:var(--nmn-muted)!important}
+#wEdit summary{padding:2px 0!important;font-size:11px}
+@media(max-width:520px){
+ .word-sheet{width:100%;max-width:100vw;padding-left:14px!important;padding-right:14px!important;border-radius:23px 23px 0 0!important;max-height:calc(96dvh - env(safe-area-inset-top))!important}
+ .word-topline{min-height:45px;gap:5px}
+ .word-modal-kicker{font-size:8px;letter-spacing:.1em}
+ .word-icon{width:35px!important;height:35px!important;min-width:35px!important;min-height:35px!important}
+ .word-sheet-scroll{padding-left:0!important;padding-right:0!important}
+ #wHead{font-size:clamp(37px,9vw,48px)!important}
+ .word-footer{margin-left:-14px!important;margin-right:-14px!important;padding-left:14px!important;padding-right:14px!important}
+ .nmn-dict-group{padding:11px!important}
+ .nmn-dict-source-row{align-items:flex-start!important}
+ .nmn-dict-mine{max-width:112px}
+ .word-footer-row{grid-template-columns:minmax(0,.76fr) minmax(0,1.24fr)!important}
+}
+@media(min-width:720px){#wBack{align-items:center;padding:18px}.word-sheet{max-height:min(90dvh,920px)!important;border-radius:25px!important}.word-footer{margin-bottom:-13px!important}}
+@media(max-width:340px){.word-modal-kicker{display:none}.word-topline{justify-content:flex-end}}
+
+
+/* Complete palette binding: replace legacy blue accents left in older UI layers. */
+#playbar{
+  --control-accent:var(--nmn-accent)!important;
+  --control-accent-soft:var(--nmn-accent-soft)!important;
+  --control-accent-line:var(--nmn-accent-border)!important;
+  background:linear-gradient(180deg,var(--nmn-surface-raised),var(--nmn-surface))!important;
+  border-color:var(--nmn-border)!important;
+}
+#playbar button{color:var(--nmn-muted)!important}
+#playbar button.round{
+  border-color:var(--nmn-accent-border)!important;
+  background:var(--nmn-accent-soft)!important;
+  color:var(--nmn-accent)!important;
+}
+#playbar button.play{
+  border-color:var(--nmn-accent)!important;
+  background:var(--nmn-accent)!important;
+  color:var(--nmn-accent-text)!important;
+  box-shadow:0 6px 19px rgba(var(--nmn-accent-rgb),.2),inset 0 1px 0 rgba(255,255,255,.2)!important;
+}
+#playbar #bClose,#playbar #bSet{color:var(--nmn-muted)!important}
+#playbar button:focus-visible,#seekbar:focus-visible{outline-color:var(--nmn-accent)!important}
+#seekbar{accent-color:var(--nmn-accent)!important}
+#seekbar::-webkit-slider-thumb{background:var(--nmn-accent)!important;box-shadow:0 1px 7px rgba(var(--nmn-accent-rgb),.35)!important}
+#seekbar::-moz-range-thumb{background:var(--nmn-accent)!important}
+
+/* Settings tabs, switches and sliders. */
+.settings-tab.active{
+  color:var(--nmn-accent)!important;
+  background:var(--nmn-accent-soft)!important;
+  border-color:var(--nmn-accent-border)!important;
+  box-shadow:inset 0 0 0 1px rgba(var(--nmn-accent-rgb),.08)!important;
+}
+.settings-tab:focus-visible{outline-color:var(--nmn-accent)!important}
+.yomi-toggle input:checked{background:var(--nmn-accent)!important;border-color:var(--nmn-accent)!important}
+.yomi-toggle input:checked:before{background:var(--nmn-accent-text)!important}
+.volume-control input,.setting-volume-row input[type=range],.settings-group-body input[type=range]{accent-color:var(--nmn-accent)!important}
+
+/* Subtitle toolbar, current-cue shortcut and learning dashboard. */
+#stage .current-cue-fab{
+  border-color:var(--nmn-accent-border)!important;
+  background:var(--nmn-surface-raised)!important;
+  color:var(--nmn-accent)!important;
+}
+#stage .current-cue-fab span{color:var(--nmn-accent)!important}
+.cue-toolbar #bComprehension,.cue-toolbar-actions button{
+  border-color:var(--nmn-accent-border)!important;
+  background:var(--nmn-accent-soft)!important;
+}
+.home-comprehension-card,.home-stat,.home-continue-card,.home-recent-card{
+  border-color:var(--nmn-border)!important;
+}
+.home-comprehension-card{background:linear-gradient(135deg,var(--nmn-accent-soft),rgba(var(--nmn-bg-rgb),.18))!important}
+.home-comprehension-score,.home-comprehension-track span,.morph-row .morph-lemma{color:var(--nmn-accent)!important}
+.home-comprehension-track span{background:var(--nmn-accent)!important}
+.morph-row{border-color:var(--nmn-border)!important}
+.morph-row.is-selected{border-color:var(--nmn-accent-border)!important;background:var(--nmn-accent-soft)!important}
+.w-tool-row button{border-color:var(--nmn-accent-border)!important;background:var(--nmn-accent-soft)!important;color:var(--nmn-accent)!important}
+.w-encounters,.w-encounter-example,.w-encounter-example:first-of-type{border-color:var(--nmn-border)!important}
+.w-encounters{background:var(--nmn-surface-soft)!important}
+.w-encounters-stat strong{color:var(--nmn-accent)!important}
+
+/* Update banner follows the current theme as well. */
+#namiUpdateNotice{
+  border-color:var(--nmn-accent-border)!important;
+  background:linear-gradient(145deg,var(--nmn-surface-raised),var(--nmn-surface))!important;
+  color:var(--nmn-text)!important;
+}
+#namiUpdateNotice strong{color:var(--nmn-text)!important}
+#namiUpdateNotice span{color:var(--nmn-muted)!important}
+#namiUpdateNotice button:not(.nami-update-dismiss){border-color:var(--nmn-accent)!important;background:var(--nmn-accent)!important;color:var(--nmn-accent-text)!important}
+#namiUpdateNotice .nami-update-dismiss{border-color:var(--nmn-border)!important;color:var(--nmn-muted)!important}
+
+/* Online/source panels and their action states. */
+#onlineView input:focus,#onlineView select:focus,#onlineView textarea:focus,
+#onlineView .on-catalog-search-row input:focus,#onlineView .on-provider-form input:focus,
+#onlineView .on-commons-search-row input:focus,#onlineView .on-yuzono-search-row input:focus{
+  border-color:var(--nmn-accent)!important;
+  box-shadow:0 0 0 3px var(--nmn-accent-soft)!important;
+}
+#onlineView .on-primary,#onlineView button.on-primary,
+#onlineView #namiHianimeSection .nh-btn.primary{
+  border-color:var(--nmn-accent)!important;
+  background:var(--nmn-accent)!important;
+  color:var(--nmn-accent-text)!important;
+}
+#onlineView .on-secondary,#onlineView .nh-btn,
+#onlineView .on-yuzono-selected,#onlineView .on-hub-intro,
+#onlineView #namiHianimeSection .nh-detail{
+  border-color:var(--nmn-accent-border)!important;
+}
+#onlineView .on-yuzono-selected,#onlineView .on-hub-intro,
+#onlineView #namiHianimeSection .nh-detail{background:var(--nmn-accent-soft)!important}
+#onlineView .on-schema-details summary,#onlineView .on-yuzono-selected a,
+#onlineView .on-commons-actions a,#onlineView #namiHianimeSection .nh-small a{
+  color:var(--nmn-accent)!important;
+}
+#onlineView #namiHianimeSection .nh-ep:hover,
+#onlineView #namiHianimeSection .nh-ep:focus-visible{
+  border-color:var(--nmn-accent)!important;
+  background:var(--nmn-accent-soft)!important;
+}
+#namiAnimeEmbedOverlay .nh-embed-toolbar button,#namiAnimeEmbedOverlay .nh-embed-toolbar a{
+  border-color:var(--nmn-accent-border)!important;
+  background:var(--nmn-accent-soft)!important;
+  color:var(--nmn-accent)!important;
+}
+#onlineView #namiHianimeSection .nh-small a{color:var(--nmn-accent)!important}
+.nh-small a{color:var(--nmn-accent)!important}
+
+/* The only intentionally independent colours are semantic word-knowledge and status colours. */
+
+
+/* Smaller legacy accents used by dictionary links, input focus and utility rows. */
+.sheet input:focus,.sheet textarea:focus,.sheet select:focus{
+  border-color:var(--nmn-accent)!important;
+  box-shadow:0 0 0 3px var(--nmn-accent-soft)!important;
+}
+input[type=checkbox],input[type=radio],input[type=range],select{accent-color:var(--nmn-accent)}
+.time-track-toggle input{accent-color:var(--nmn-accent)!important}
+.nf-link,.nf-aibtn,.yomitan-article [data-yomi="example-keyword"]{
+  color:var(--nmn-accent)!important;
+}
+.home-folder-icon{color:var(--nmn-accent)!important}
+#playerHeader .current-cue-header{color:var(--nmn-accent)!important}
+#onlineView .on-addon-episode:hover,#onlineView .on-addon-stream:hover{
+  border-color:var(--nmn-accent-border)!important;
+}
+#onlineView .on-yuzono-search-row input:focus,#onlineView .on-yuzono-search-row select:focus,
+#onlineView .on-stream-title:focus,#onlineView #onlineStreamUrl:focus,
+#onlineView .on-stremio-add-row input:focus,#onlineView .on-stremio-search-row input:focus{
+  border-color:var(--nmn-accent)!important;
+  box-shadow:0 0 0 3px var(--nmn-accent-soft)!important;
+}
+#onlineView #namiHianimeSection .nh-btn:not(.primary){
+  border-color:var(--nmn-accent-border)!important;
+  background:var(--nmn-accent-soft)!important;
+  color:var(--nmn-accent)!important;
+}
+
+
+/* Shared legacy variables are aliases of the active two-colour theme. */
+:root{
+  --accent:var(--nmn-accent);
+  --accent-rgb:var(--nmn-accent-rgb);
+  --text:var(--nmn-text);
+  --muted:var(--nmn-muted);
+  --ink:var(--nmn-text);
+  --edge:var(--nmn-border);
+}
+
+
+/* Native range controls and text selection use the active accent too. */
+input[type=range]::-webkit-slider-thumb{
+  background:var(--nmn-accent)!important;
+  box-shadow:0 0 0 4px var(--nmn-accent-soft)!important;
+}
+input[type=range]::-moz-range-thumb{
+  background:var(--nmn-accent)!important;
+  box-shadow:0 0 0 4px var(--nmn-accent-soft)!important;
+}
+::selection{background:var(--nmn-accent-soft)!important;color:var(--nmn-text)!important}
+.word-footer .nf-aibtn{color:var(--nmn-accent)!important}
+
 </style>
 </head>
 <body>
@@ -1548,7 +1881,7 @@ html.ios-home-screen #bottomNav .bottom-nav-item {
 <input aria-label="Адрес API сервера" autocomplete="url" id="nhApiBase" inputmode="url" placeholder="Адрес API на Vercel — https://имя-проекта.vercel.app" spellcheck="false" type="url"/>
 <button class="nh-btn" id="nhApiCheck" type="button">Проверить</button>
 </div>
-<div class="nh-small">Адрес API сохраняется только в этом браузере. <a href="https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fryanwtf7%2Fhianime-api" rel="noopener noreferrer" style="color:#9bcfff" target="_blank">Развернуть API на Vercel ↗</a> (один раз), затем вставьте адрес проекта здесь.</div>
+<div class="nh-small">Адрес API сохраняется только в этом браузере. <a href="https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fryanwtf7%2Fhianime-api" rel="noopener noreferrer" style="color:var(--nmn-accent)" target="_blank">Развернуть API на Vercel ↗</a> (один раз), затем вставьте адрес проекта здесь.</div>
 <div class="nh-search-row" style="margin-top:12px">
 <input aria-label="Название аниме" autocomplete="off" id="nhSearchQuery" placeholder="Например: One Piece, Frieren, Bocchi the Rock" type="search"/>
 <button class="nh-btn primary" id="nhSearchButton" type="button">Найти аниме</button>
@@ -1679,17 +2012,22 @@ html.ios-home-screen #bottomNav .bottom-nav-item {
 <div aria-label="Словарная карточка" aria-modal="true" class="word-sheet" id="wSheet" role="dialog">
 <div class="grab"></div>
 <div class="word-topline">
-<div class="word-reading-wrap"><span class="word-reading jp" id="wReading"></span><sup id="wAccent"></sup><div id="wPitch"></div></div>
-<button aria-label="Озвучить слово" class="word-icon" id="wAudio">♬</button>
+<span class="word-modal-kicker">СЛОВАРНАЯ КАРТОЧКА</span>
 <span class="grow"></span>
-<button aria-label="К статье" class="word-icon" id="wSpark">✧</button>
-<button aria-label="Перейти к реплике" class="word-icon" id="wMovie">▤</button>
-<button aria-label="Закрыть" class="word-icon close" id="wClose">×</button>
+<button aria-label="Озвучить слово" class="word-icon" id="wAudio" type="button" title="Озвучить слово">♬</button>
+<button aria-label="К словарной статье" class="word-icon" id="wSpark" type="button" title="К словарной статье">✧</button>
+<button aria-label="Перейти к реплике" class="word-icon" id="wMovie" type="button" title="Перейти к реплике">▤</button>
+<button aria-label="Закрыть" class="word-icon close" id="wClose" type="button">×</button>
 </div>
 <div class="word-sheet-scroll" id="wScroll">
+<section class="word-hero" aria-label="Слово и его чтение">
 <h1 class="jp" id="wHead"></h1>
+<div class="word-reading-wrap"><span class="word-reading jp" id="wReading"></span><sup id="wAccent"></sup></div>
+<div id="wPitch"></div>
 <div id="wMeta"></div>
 <div id="wDeckStatus" class="w-deck-status" aria-live="polite">Проверка колоды…</div>
+</section>
+<div class="word-section-heading"><span>Значения</span><span class="word-section-rule"></span></div>
 <div id="wArticle"></div>
 <div class="w-tool-row"><button id="wMorph" type="button">Морфологический разбор</button><span>Форма слова и его словарная основа</span></div>
 <section id="wEncounters" class="w-encounters" aria-live="polite"><div class="w-encounters-title">История встреч</div><div class="w-encounters-empty">Загружаю историю…</div></section>
@@ -1720,7 +2058,30 @@ html.ios-home-screen #bottomNav .bottom-nav-item {
 <button aria-controls="sPlayerPanel" aria-selected="true" class="settings-tab active" id="sTabPlayer" role="tab" type="button">Видео и субтитры</button>
 <button aria-controls="sOtherPanel" aria-selected="false" class="settings-tab" id="sTabOther" role="tab" type="button">Словари и аккаунт</button>
 </div>
-<section aria-labelledby="sTabPlayer" class="settings-panel" hidden="" id="sPlayerPanel" role="tabpanel"><div class="settings-panel-intro"><strong>Настройки плеера</strong><span>Только параметры просмотра и обработки видео.</span></div><details class="settings-group"><summary><span>Видео и производительность</span><small>Параметры воспроизведения и обработки файлов</small></summary><div class="settings-group-body"><label class="t"><span>Снимать кадр и звук сцены</span><input id="sScene" type="checkbox"/></label><label class="t"><span>Пауза в конце реплики</span><input id="sPauseEnd" type="checkbox"/></label><label class="t"><span>Движок MKV</span><select id="sMkvEngine" style="width:auto;max-width:62%"><option value="auto">Авто — Mediabunny + HEVC.js → Movi → Worker</option><option value="mediabunny">Только Mediabunny (WebCodecs)</option><option value="movi">Только Movi (аппаратный WebCodecs)</option><option value="soft">Только Worker (программный)</option></select></label><label class="t"><span>Экономный режим видео</span><input id="sMkvLite" type="checkbox"/></label><div class="hint">Авто сначала использует Mediabunny: он читает Matroska/MKV частями прямо из локального File и передаёт видеоданные в WebCodecs без полной перепаковки в MP4. Тип декодирования выбирает сам браузер с учётом доступных аппаратных возможностей. Для HEVC Main/Main 10 при отсутствии нативной поддержки автоматически подключается HEVC.js (WASM в отдельном Worker); при ошибке открытия пробуются Movi и отдельный Worker. Режим «Только Mediabunny» нужен для отдельной проверки нового движка. Для загрузки библиотеки нужен интернет; сам видеофайл остаётся на устройстве. WebCodecs поддерживает не все кодеки: доступность H.264, HEVC, VP9 и аудиоформатов зависит от браузера и устройства. Неподдерживаемые дорожки не будут насильно декодироваться.</div></div></details><details class="settings-group"><summary><span>Скорость и громкость</span><small>Настрой звук и темп воспроизведения</small></summary><div class="settings-group-body playback-settings-body"><label class="setting-control-row speed-control" for="playSpeed"><span>Скорость воспроизведения</span><select aria-label="Скорость воспроизведения" id="playSpeed"><option value="0.75">0,75×</option><option value="0.9">0,9×</option><option selected="" value="1">1×</option><option value="1.1">1,1×</option><option value="1.25">1,25×</option><option value="1.5">1,5×</option><option value="1.75">1,75×</option><option value="2">2×</option></select></label><div class="setting-volume-row"><label class="setting-control-row volume-control" for="volume"><span>Громкость</span><input aria-label="Громкость" id="volume" max="1" min="0" step="0.05" type="range" value="1"/></label><button aria-label="Выключить звук" class="mute-toggle" id="bMute" type="button">Выключить звук</button></div></div></details></section>
+<section aria-labelledby="sTabPlayer" class="settings-panel" hidden="" id="sPlayerPanel" role="tabpanel"><div class="settings-panel-intro"><strong>Настройки плеера</strong><span>Параметры внешнего вида, просмотра и обработки видео.</span></div>
+<details class="settings-group theme-settings-group" id="themeSettingsGroup">
+<summary><span>Цветовая тема</span><small>Готовые сочетания и собственные два цвета</small></summary>
+<div class="settings-group-body">
+<div class="theme-presets" id="themePresets" role="group" aria-label="Готовые цветовые темы">
+<button class="theme-preset" type="button" data-theme-preset="midnight-blue" aria-pressed="true"><span class="theme-preset-swatches" style="--swatch-bg:#0b0f17;--swatch-accent:#83bff0"><i></i><i></i></span><span class="theme-preset-copy"><strong>Ночной синий</strong><small>Графитовый фон · мягкий голубой</small></span><span class="theme-preset-check">✓</span></button>
+<button class="theme-preset" type="button" data-theme-preset="graphite-violet" aria-pressed="false"><span class="theme-preset-swatches" style="--swatch-bg:#101015;--swatch-accent:#b3a0e8"><i></i><i></i></span><span class="theme-preset-copy"><strong>Графит и лаванда</strong><small>Тёмный графит · приглушённый фиолетовый</small></span><span class="theme-preset-check">✓</span></button>
+<button class="theme-preset" type="button" data-theme-preset="deep-teal" aria-pressed="false"><span class="theme-preset-swatches" style="--swatch-bg:#0b1214;--swatch-accent:#82c9c4"><i></i><i></i></span><span class="theme-preset-copy"><strong>Глубокий teal</strong><small>Холодный тёмный фон · бирюзовый</small></span><span class="theme-preset-check">✓</span></button>
+<button class="theme-preset" type="button" data-theme-preset="forest-mint" aria-pressed="false"><span class="theme-preset-swatches" style="--swatch-bg:#0d130f;--swatch-accent:#9ac3a2"><i></i><i></i></span><span class="theme-preset-copy"><strong>Лесной графит</strong><small>Тёмный зелёный · мягкая мята</small></span><span class="theme-preset-check">✓</span></button>
+<button class="theme-preset" type="button" data-theme-preset="plum-rose" aria-pressed="false"><span class="theme-preset-swatches" style="--swatch-bg:#150f15;--swatch-accent:#d09ab5"><i></i><i></i></span><span class="theme-preset-copy"><strong>Сливовый</strong><small>Тёмная слива · пыльная роза</small></span><span class="theme-preset-check">✓</span></button>
+<button class="theme-preset" type="button" data-theme-preset="warm-sand" aria-pressed="false"><span class="theme-preset-swatches" style="--swatch-bg:#15120e;--swatch-accent:#d0b38b"><i></i><i></i></span><span class="theme-preset-copy"><strong>Тёплый графит</strong><small>Угольный фон · мягкий песочный</small></span><span class="theme-preset-check">✓</span></button>
+</div>
+<div class="theme-custom-card" id="themeCustomCard">
+<div class="theme-custom-heading"><div><strong>Своя тема</strong><small>Настрой два основных цвета</small></div><span class="theme-custom-badge">2 цвета</span></div>
+<div class="theme-color-fields">
+<label class="theme-color-control" for="sThemeBg"><span>Основной фон</span><input id="sThemeBg" type="color" value="#0b0f17" aria-label="Основной цвет фона"/></label>
+<label class="theme-color-control" for="sThemeAccent"><span>Акцентный цвет</span><input id="sThemeAccent" type="color" value="#83bff0" aria-label="Акцентный цвет"/></label>
+</div>
+<div class="theme-custom-preview" id="themeCustomPreview"><span>Предпросмотр</span><i></i><b>Текст и акцент</b></div>
+</div>
+<div class="hint">Оттенки интерфейса автоматически подстраиваются под выбранную пару. Для комфортного чтения лучше выбирать тёмный фон и не слишком яркий акцент.</div>
+</div>
+</details>
+<details class="settings-group"><summary><span>Видео и производительность</span><small>Параметры воспроизведения и обработки файлов</small></summary><div class="settings-group-body"><label class="t"><span>Снимать кадр и звук сцены</span><input id="sScene" type="checkbox"/></label><label class="t"><span>Пауза в конце реплики</span><input id="sPauseEnd" type="checkbox"/></label><label class="t"><span>Движок MKV</span><select id="sMkvEngine" style="width:auto;max-width:62%"><option value="auto">Авто — Mediabunny + HEVC.js → Movi → Worker</option><option value="mediabunny">Только Mediabunny (WebCodecs)</option><option value="movi">Только Movi (аппаратный WebCodecs)</option><option value="soft">Только Worker (программный)</option></select></label><label class="t"><span>Экономный режим видео</span><input id="sMkvLite" type="checkbox"/></label><div class="hint">Авто сначала использует Mediabunny: он читает Matroska/MKV частями прямо из локального File и передаёт видеоданные в WebCodecs без полной перепаковки в MP4. Тип декодирования выбирает сам браузер с учётом доступных аппаратных возможностей. Для HEVC Main/Main 10 при отсутствии нативной поддержки автоматически подключается HEVC.js (WASM в отдельном Worker); при ошибке открытия пробуются Movi и отдельный Worker. Режим «Только Mediabunny» нужен для отдельной проверки нового движка. Для загрузки библиотеки нужен интернет; сам видеофайл остаётся на устройстве. WebCodecs поддерживает не все кодеки: доступность H.264, HEVC, VP9 и аудиоформатов зависит от браузера и устройства. Неподдерживаемые дорожки не будут насильно декодироваться.</div></div></details><details class="settings-group"><summary><span>Скорость и громкость</span><small>Настрой звук и темп воспроизведения</small></summary><div class="settings-group-body playback-settings-body"><label class="setting-control-row speed-control" for="playSpeed"><span>Скорость воспроизведения</span><select aria-label="Скорость воспроизведения" id="playSpeed"><option value="0.75">0,75×</option><option value="0.9">0,9×</option><option selected="" value="1">1×</option><option value="1.1">1,1×</option><option value="1.25">1,25×</option><option value="1.5">1,5×</option><option value="1.75">1,75×</option><option value="2">2×</option></select></label><div class="setting-volume-row"><label class="setting-control-row volume-control" for="volume"><span>Громкость</span><input aria-label="Громкость" id="volume" max="1" min="0" step="0.05" type="range" value="1"/></label><button aria-label="Выключить звук" class="mute-toggle" id="bMute" type="button">Выключить звук</button></div></div></details></section>
 <section aria-labelledby="sTabOther" class="settings-panel" hidden="" id="sOtherPanel" role="tabpanel">
 <details class="settings-group">
 <summary><span>Аккаунт Naminori</span><small>API-токен и синхронизация времени</small></summary>
@@ -7589,10 +7950,11 @@ return { timeToMs, stripTags, снятьФуригану, раскрытьСущ
     element.style.pointerEvents = "auto";
     element.style.background = "#000";
     element.style.zIndex = "2";
-    element.style.setProperty("--movi-primary-color", "#78baf1");
+    var themeAccent = getComputedStyle(document.documentElement).getPropertyValue("--nmn-accent").trim() || "#78baf1";
+    element.style.setProperty("--movi-primary-color", themeAccent);
     element.style.setProperty("--movi-bg-color", "rgba(8,12,20,.94)");
     element.style.setProperty("--movi-text-color", "#edf4ff");
-    element.style.setProperty("--movi-progress-color", "#78baf1");
+    element.style.setProperty("--movi-progress-color", themeAccent);
     element.style.setProperty("--movi-buffer-color", "rgba(255,255,255,.22)");
     // The host must remain laid out while hidden so MoviPlayer's own ResizeObserver
     // can measure the real stage dimensions on iOS Safari.
@@ -13827,6 +14189,165 @@ return { timeToMs, stripTags, снятьФуригану, раскрытьСущ
 })();
 
 </script>
+<script id="namiplayer-visual-theme-script">
+(function () {
+  "use strict";
+
+  var STORAGE_KEY = "nmn:visual-theme";
+  var PRESETS = {
+    "midnight-blue": { name: "Ночной синий", bg: "#0b0f17", accent: "#83bff0" },
+    "graphite-violet": { name: "Графит и лаванда", bg: "#101015", accent: "#b3a0e8" },
+    "deep-teal": { name: "Глубокий teal", bg: "#0b1214", accent: "#82c9c4" },
+    "forest-mint": { name: "Лесной графит", bg: "#0d130f", accent: "#9ac3a2" },
+    "plum-rose": { name: "Сливовый", bg: "#150f15", accent: "#d09ab5" },
+    "warm-sand": { name: "Тёплый графит", bg: "#15120e", accent: "#d0b38b" }
+  };
+  var FALLBACK = { preset: "midnight-blue", bg: PRESETS["midnight-blue"].bg, accent: PRESETS["midnight-blue"].accent };
+  var current = loadTheme();
+  var root = document.documentElement;
+  var bgInput = document.getElementById("sThemeBg");
+  var accentInput = document.getElementById("sThemeAccent");
+  var presetButtons = Array.prototype.slice.call(document.querySelectorAll("[data-theme-preset]"));
+
+  function validHex(value, fallback) {
+    var text = String(value || "").trim();
+    if (/^#[0-9a-f]{6}$/i.test(text)) return text.toLowerCase();
+    if (/^#[0-9a-f]{3}$/i.test(text)) return "#" + text[1] + text[1] + text[2] + text[2] + text[3] + text[3];
+    return fallback;
+  }
+  function loadTheme() {
+    try {
+      var saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || "null");
+      if (!saved || typeof saved !== "object") return Object.assign({}, FALLBACK);
+      var preset = PRESETS[saved.preset] ? saved.preset : "custom";
+      return { preset: preset, bg: validHex(saved.bg, FALLBACK.bg), accent: validHex(saved.accent, FALLBACK.accent) };
+    } catch (e) { return Object.assign({}, FALLBACK); }
+  }
+  function rgb(hex) {
+    var value = validHex(hex, "#000000").slice(1);
+    return { r: parseInt(value.slice(0, 2), 16), g: parseInt(value.slice(2, 4), 16), b: parseInt(value.slice(4, 6), 16) };
+  }
+  function rgba(hex, alpha) {
+    var c = rgb(hex);
+    return "rgba(" + c.r + "," + c.g + "," + c.b + "," + alpha + ")";
+  }
+  function mix(a, b, amount) {
+    var x = rgb(a), y = rgb(b), t = Math.max(0, Math.min(1, amount));
+    function part(k) { return Math.round(x[k] * (1 - t) + y[k] * t).toString(16).padStart(2, "0"); }
+    return "#" + part("r") + part("g") + part("b");
+  }
+  function contrastText(hex) {
+    var c = rgb(hex);
+    var luminance = (0.2126 * c.r + 0.7152 * c.g + 0.0722 * c.b) / 255;
+    return luminance > 0.58 ? "#10131a" : "#f7f8fb";
+  }
+  function persist() {
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(current)); } catch (e) {}
+  }
+  function syncControls() {
+    if (bgInput) bgInput.value = current.bg;
+    if (accentInput) accentInput.value = current.accent;
+    presetButtons.forEach(function (button) {
+      var selected = button.getAttribute("data-theme-preset") === current.preset;
+      button.classList.toggle("is-active", selected);
+      button.setAttribute("aria-pressed", selected ? "true" : "false");
+    });
+    var preview = document.getElementById("themeCustomPreview");
+    if (preview) {
+      preview.style.setProperty("--preview-bg", current.bg);
+      preview.style.setProperty("--preview-accent", current.accent);
+    }
+  }
+  function applyTheme() {
+    var bg = current.bg, accent = current.accent;
+    var surface = mix(bg, "#ffffff", 0.055);
+    var surfaceRaised = mix(bg, accent, 0.105);
+    var surfaceSoft = mix(bg, accent, 0.075);
+    var surfaceInput = mix(bg, "#ffffff", 0.075);
+    var border = rgba(accent, 0.19);
+    var text = mix(bg, "#ffffff", 0.92);
+    var muted = mix(bg, "#ffffff", 0.55);
+    var accentSoft = rgba(accent, 0.12);
+    var accentBorder = rgba(accent, 0.25);
+    var values = {
+      "--bg": bg,
+      "--fg": text,
+      "--mut": muted,
+      "--card": surface,
+      "--line": rgba(accent, 0.16),
+      "--acc": accent,
+      "--acc-fg": contrastText(accent),
+      "--ink": text,
+      "--muted": muted,
+      "--edge": border,
+      "--blue": accent,
+      "--violet": mix(accent, "#ffffff", 0.17),
+      "--accent": accent,
+      "--accent-rgb": [rgb(accent).r, rgb(accent).g, rgb(accent).b].join(","),
+      "--text": text,
+      "--control-accent": accent,
+      "--control-accent-soft": accentSoft,
+      "--control-accent-line": accentBorder,
+      "--movi-primary-color": accent,
+      "--movi-progress-color": accent,
+      "--nami-accent": accent,
+      "--nami-accent-2": mix(accent, "#ffffff", 0.2),
+      "--nami-panel": surface,
+      "--nami-border": border,
+      "--nmn-bg": bg,
+      "--nmn-bg-rgb": [rgb(bg).r, rgb(bg).g, rgb(bg).b].join(","),
+      "--nmn-surface": surface,
+      "--nmn-surface-raised": surfaceRaised,
+      "--nmn-surface-soft": surfaceSoft,
+      "--nmn-input": surfaceInput,
+      "--nmn-text": text,
+      "--nmn-muted": muted,
+      "--nmn-accent": accent,
+      "--nmn-accent-rgb": [rgb(accent).r, rgb(accent).g, rgb(accent).b].join(","),
+      "--nmn-accent-text": contrastText(accent),
+      "--nmn-accent-soft": accentSoft,
+      "--nmn-accent-border": accentBorder,
+      "--nmn-border": border,
+      "--nmn-shadow": rgba("#000000", 0.34)
+    };
+    Object.keys(values).forEach(function (name) { root.style.setProperty(name, values[name]); });
+    root.dataset.nmnTheme = current.preset;
+    var themeMeta = document.querySelector('meta[name="theme-color"]');
+    if (themeMeta) themeMeta.setAttribute("content", bg);
+    // MoviPlayer reads these custom properties from its host. Update an
+    // already-open MKV player too, not only players created after the change.
+    document.querySelectorAll(".mkv-player").forEach(function (player) {
+      player.style.setProperty("--movi-primary-color", accent);
+      player.style.setProperty("--movi-progress-color", accent);
+    });
+    syncControls();
+  }
+  function choosePreset(id) {
+    var preset = PRESETS[id];
+    if (!preset) return;
+    current = { preset: id, bg: preset.bg, accent: preset.accent };
+    applyTheme();
+    persist();
+  }
+  function chooseCustom() {
+    current = {
+      preset: "custom",
+      bg: validHex(bgInput && bgInput.value, current.bg),
+      accent: validHex(accentInput && accentInput.value, current.accent)
+    };
+    applyTheme();
+    persist();
+  }
+
+  presetButtons.forEach(function (button) {
+    button.addEventListener("click", function () { choosePreset(button.getAttribute("data-theme-preset")); });
+  });
+  if (bgInput) bgInput.addEventListener("input", chooseCustom);
+  if (accentInput) accentInput.addEventListener("input", chooseCustom);
+  applyTheme();
+})();
+
+</script>
 <script id="onlineCommonsModule">
 (function () {
   "use strict";
@@ -14012,6 +14533,7 @@ return { timeToMs, stripTags, снятьФуригану, раскрытьСущ
   var example = $("onlineCommonsExample");
   if (example) example.addEventListener("click", function () { if (input) input.value = "Namakura Gatana"; runSearch(); });
 })();
+
 </script>
 <script id="yuzonoRepositoryScript">
 (function () {
@@ -14185,6 +14707,7 @@ return { timeToMs, stripTags, снятьФуригану, раскрытьСущ
   try { var saved = JSON.parse(localStorage.getItem(SELECTED_KEY) || "null"); if (saved && saved.pkg) selectItem(saved); } catch (_) {}
   fetchIndex();
 })();
+
 </script>
 <script id="namiHianimeApiScript">
 (function () {
@@ -14397,6 +14920,7 @@ return { timeToMs, stripTags, снятьФуригану, раскрытьСущ
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", bind); else bind();
 })();
+
 </script>
 
 
@@ -14440,6 +14964,7 @@ return { timeToMs, stripTags, снятьФуригану, раскрытьСущ
     }catch(err){console.warn('Namiplayer update check failed:',err);}
   });
 })();
+
 </script>
 
 </body>
